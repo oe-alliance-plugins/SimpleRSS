@@ -1153,7 +1153,6 @@ class RSSPoller:  # Keeps all Feed and takes care of (automatic) updates
 			found = False
 		self.feeds = newfeeds
 		self.reloading = False
-		self.poll
 
 
 class ElementWrapper:  # based on https://effbot.org/zone/element-rss-wrapper.htm

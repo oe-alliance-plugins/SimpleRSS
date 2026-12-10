@@ -29,7 +29,6 @@ class RSSGlobals:
 	ICON_RESOLUTION = "HD" if RESOLUTION == "HD" else "FHD"
 	PLUGINPATH = resolveFilename(SCOPE_PLUGINS, PLUGIN_EXT)
 	HD_EXTENSION = "_HD.png"
-	PLACE_HOLDER = "{pluginpath}"
 	USER_FEED_FILE = join(gettempdir(), MODULE_NAME.lower(), "feeds.xml")
 	TEMP_DIRECTORY = TemporaryDirectory(prefix=f"{MODULE_NAME.lower()}-")
 	TEMPPATH = TEMP_DIRECTORY.name
