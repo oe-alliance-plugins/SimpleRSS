@@ -13,4 +13,6 @@
 			<item level="0" text="Ticker-Schrittweite [Pixel]:" description="Pixelzahl pro Scrollschritt. Hohe Werte können ruckeln." restart="gui">config.plugins.simpleRSS.ticker_scrollspeed</item>
 		</if>
 	</setup>
+	<setup key="RSSFeedSetup" title="RSS Feeds" />
+	<setup key="RSSFeedEdit" title="Simple RSS Reader Setup" />
 </setupxml>

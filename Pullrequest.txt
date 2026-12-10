@@ -1,0 +1,17 @@
+[SimpleRSS] v1.3 code restructuring, modern setup and improved skin scaling
+- new: code split into "plugin.py" (entry points), "ui.py" (screens, feed logic, poller) and "globals.py" (class "RSSGlobals" with all shared values)
+- improvement: settings and feed editing now use the standard "Screens.Setup" together with "setup.xml" (no more "ConfigListScreen")
+- improvement: feed import from "/tmp/simplerss/feeds.xml" handles multiple feeds and skips duplicates
+- improvement: runtime files are stored in a separate temporary directory, symlinks are not followed when reading files (Linux)
+- bugfixed: incompatible method overrides ("createSummary", "__getitem__") and several possible "None" accesses (notifications, session, PicturePlayer)
+- code: internal names converted to snake_case, screen classes to PascalCase (old skin names are still supported)
+- code: all string formatting converted to f-strings, simplified regular expression with super-linear runtime, mixed tabs/spaces fixed
+- code: all files (code, skins) use LF line endings
+
+Skins and icons
+- all skins now use the placeholder "{pluginpath}" instead of a hard coded plugin path
+- HD skins are used as base: for FHD and WQHD the FHD-icons are loaded automatically, WQHD icons are scaled up ("scaleFlags")
+- resolution suffix renamed from "fHD" to "FHD" (icons and code)
+- separator lines of the lists are no longer pictures but simple "eLabel" lines, which scale without quality loss
+- unused icons removed (line, key_red/green/yellow/blue, rss, picbg)
+- all translations modified accordingly
